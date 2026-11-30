@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Masaža na Knežiji u Zagrebu i okolici. Relaksacijska, sportska, aromamasaža te masaža leđa i vrata. Javite se za dogovor termina.">
+  <title>Masaža Knežija | Masaže u Zagrebu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #fff6f1;
+      --paper-light: #fffaf7;
+      --ink: #493b37;
+      --muted: #7b6d68;
+      --peach: #F8A39D;
+      --peach-band: #F7C5BC;
+      --line: #ecddd6;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    button { font: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+
+    .topline {
+      padding: 11px 20px;
+      background: var(--peach-band);
+      color: var(--ink);
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .topline span { color: var(--ink); }
+    header {
+      position: relative;
+      z-index: 3;
+      background: var(--paper);
+    }
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 41px;
+      height: 41px;
+      flex: 0 0 auto;
+      color: var(--peach);
+    }
+    .brand-mark path {
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.7;
+    }
+    .brand-lockup { display: grid; gap: 1px; }
+    .brand-title {
+      font-family: var(--serif);
+      font-size: 22px;
+      letter-spacing: -.045em;
+      line-height: 1.1;
+    }
+    .brand-subtitle {
+      color: var(--ink);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: .22em;
+      line-height: 1.4;
+    }
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a {
+      color: #705f58;
+      font-size: 12px;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover { color: var(--ink); text-decoration-color: var(--peach); }
+    .nav-links .nav-cta {
+      padding: 13px 19px;
+      border: 1px solid var(--peach);
+      color: var(--ink);
+    }
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .hero {
+      display: grid;
+      min-height: 590px;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 7%;
+      padding-block: 62px 76px;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 24px; height: 1px; background: var(--peach); content: ""; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 520px;
+      margin-block: 23px 20px;
+      font-family: var(--serif);
+      font-size: clamp(48px, 6vw, 75px);
+      font-weight: 400;
+      letter-spacing: -.055em;
+      line-height: 1.04;
+    }
+    h1 em {
+      background: linear-gradient(transparent 62%, var(--peach-band) 62%);
+      font-weight: 400;
+    }
+    .hero-copy {
+      max-width: 430px;
+      margin-bottom: 29px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      padding: 0 21px;
+      background: var(--peach);
+      color: var(--ink);
+      font-size: 12px;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: #f38f89; }
+    .button .arrow { color: var(--ink); font-size: 17px; }
+    .hero-note {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 31px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    .note-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--peach); }
+    .hero-visual { position: relative; padding: 0 24px 25px 0; }
+    .hero-photo {
+      width: 100%;
+      height: 438px;
+      object-fit: cover;
+      object-position: 50% 45%;
+    }
+    .hero-visual::after {
+      position: absolute;
+      z-index: -1;
+      right: 0;
+      bottom: 0;
+      width: 80%;
+      height: 82%;
+      border: 1px solid #c9c4b8;
+      content: "";
+    }
+    .photo-caption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      width: 172px;
+      min-height: 86px;
+      flex-direction: column;
+      justify-content: center;
+      padding: 14px 19px;
+      background: var(--paper-light);
+      color: var(--ink);
+    }
+    .photo-caption strong { font-family: var(--serif); font-size: 19px; font-weight: 400; }
+    .photo-caption span { margin-top: 4px; color: var(--muted); font-size: 10px; }
+
+    .intro {
+      padding-block: 75px 78px;
+      background: var(--peach-band);
+      color: var(--ink);
+      text-align: center;
+    }
+    .intro .eyebrow { justify-content: center; color: var(--ink); }
+    .intro h2 {
+      max-width: 660px;
+      margin: 20px auto 16px;
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 400;
+      letter-spacing: -.04em;
+      line-height: 1.2;
+    }
+    .intro p {
+      max-width: 580px;
+      margin: auto;
+      color: var(--ink);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .services { padding-block: 96px 102px; }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 32px;
+      margin-bottom: 40px;
+    }
+    .section-heading h2 {
+      max-width: 510px;
+      margin: 14px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(36px, 4.5vw, 54px);
+      font-weight: 400;
+      letter-spacing: -.045em;
+      line-height: 1.1;
+    }
+    .section-heading > p {
+      max-width: 330px;
+      margin-bottom: 3px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+    .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+    .service-card {
+      min-height: 270px;
+      padding: 23px 20px 21px;
+      border: 1px solid var(--line);
+      background: rgba(251, 250, 246, .48);
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .service-card:hover { transform: translateY(-4px); border-color: #d8b8b2; }
+    .service-number { color: var(--ink); font-family: var(--serif); font-size: 17px; }
+    .service-card h3 {
+      margin: 32px 0 10px;
+      font-family: var(--serif);
+      font-size: 23px;
+      font-weight: 400;
+      letter-spacing: -.025em;
+    }
+    .service-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
+    .service-icon {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      margin-top: 20px;
+      border: 1px solid #ddcfc4;
+      border-radius: 50%;
+      color: var(--peach);
+      font-family: var(--serif);
+      font-size: 16px;
+    }
+
+    .experience {
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      align-items: center;
+      gap: 9%;
+      padding-block: 20px 108px;
+    }
+    .experience-image { position: relative; }
+    .experience-image img { width: 100%; height: 410px; object-fit: cover; }
+    .experience-image::before {
+      position: absolute;
+      top: -13px;
+      left: -13px;
+      width: 86px;
+      height: 86px;
+      border-top: 1px solid var(--peach);
+      border-left: 1px solid var(--peach);
+      content: "";
+    }
+    .experience-copy { padding: 20px 0; }
+    .experience-copy h2 {
+      max-width: 470px;
+      margin: 18px 0;
+      font-family: var(--serif);
+      font-size: clamp(36px, 4vw, 49px);
+      font-weight: 400;
+      letter-spacing: -.045em;
+      line-height: 1.12;
+    }
+    .experience-copy p {
+      max-width: 440px;
+      margin-bottom: 23px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .text-link span { color: var(--peach); font-size: 17px; }
+
+    .quote {
+      padding: 70px 24px;
+      background: var(--peach-band);
+      text-align: center;
+    }
+    .quote-mark { color: var(--ink); font-family: var(--serif); font-size: 45px; line-height: .8; }
+    .quote blockquote {
+      max-width: 660px;
+      margin: 20px auto 16px;
+      font-family: var(--serif);
+      font-size: clamp(24px, 3vw, 34px);
+      letter-spacing: -.025em;
+      line-height: 1.4;
+    }
+    .quote cite { color: var(--muted); font-size: 10px; font-style: normal; letter-spacing: .12em; text-transform: uppercase; }
+
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr .75fr;
+      align-items: center;
+      gap: 7%;
+      padding-block: 95px;
+    }
+    .contact h2 {
+      max-width: 520px;
+      margin: 16px 0;
+      font-family: var(--serif);
+      font-size: clamp(39px, 5vw, 57px);
+      font-weight: 400;
+      letter-spacing: -.05em;
+      line-height: 1.08;
+    }
+    .contact-copy { max-width: 440px; margin-bottom: 24px; color: var(--muted); font-size: 12px; line-height: 1.9; }
+    .contact-card { padding: 26px; border: 1px solid var(--line); background: var(--paper-light); }
+    .contact-card h3 { margin-bottom: 9px; font-family: var(--serif); font-size: 23px; font-weight: 400; }
+    .contact-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
+    .contact-details { margin-top: 15px; }
+    .contact-detail { padding: 14px 0; border-top: 1px solid var(--line); }
+    .contact-detail span {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .contact-detail strong { color: var(--ink); font-family: var(--serif); font-size: 17px; font-weight: 400; }
+    footer { padding-block: 23px; border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-inner .brand-mark { width: 34px; height: 34px; }
+    .footer-inner .brand-title { font-size: 18px; }
+    .footer-inner .brand-subtitle { font-size: 7px; }
+    .footer-copy { color: var(--muted); font-size: 10px; }
+
+    @media (max-width: 800px) {
+      .hero { min-height: auto; grid-template-columns: 1fr 1fr; gap: 5%; padding-block: 55px 66px; }
+      .hero-photo { height: 360px; }
+      .nav-links { gap: 20px; }
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .experience { gap: 7%; }
+      .experience-image img { height: 350px; }
+    }
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 36px, 460px); }
+      .topline { font-size: 9px; letter-spacing: .1em; }
+      .nav { min-height: 70px; }
+      .brand-mark { width: 37px; height: 37px; }
+      .brand-title { font-size: 20px; }
+      .menu-toggle { display: block; padding: 10px 0 10px 10px; }
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 18px 18px;
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links a { padding: 13px 3px; }
+      .nav-links .nav-cta { margin-top: 6px; text-align: center; }
+      .hero { grid-template-columns: 1fr; gap: 34px; padding-block: 48px 56px; }
+      h1 { max-width: 440px; font-size: clamp(48px, 14vw, 66px); }
+      .hero-copy { max-width: 390px; }
+      .hero-photo { height: min(105vw, 410px); }
+      .hero-visual { margin-right: 7px; }
+      .intro { padding-block: 61px; }
+      .services { padding-block: 70px; }
+      .section-heading { align-items: start; flex-direction: column; gap: 14px; margin-bottom: 27px; }
+      .section-heading > p { margin: 0; }
+      .service-grid { gap: 10px; }
+      .service-card { min-height: 254px; padding: 18px 15px; }
+      .service-card h3 { margin-top: 26px; font-size: 21px; }
+      .experience { grid-template-columns: 1fr; gap: 32px; padding-block: 10px 70px; }
+      .experience-image img { height: 360px; }
+      .experience-copy { padding: 0; }
+      .quote { padding: 58px 20px; }
+      .contact { grid-template-columns: 1fr; gap: 28px; padding-block: 70px; }
+      .contact-card { padding: 22px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline">Mali predah za tijelo, <span>velika razlika za dan</span></div>
+  <header>
+    <nav class="nav wrap" aria-label="Glavna navigacija">
+      <a class="brand" href="#pocetna" aria-label="Masaža Knežija — početna">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 27c-1.8-1.5-7.5-5.5-7.5-9.5a4.5 4.5 0 0 1 7.5-3.3 4.5 4.5 0 0 1 7.5 3.3c0 4-5.7 8-7.5 9.5Z" />
+          <path d="M4.5 28c3.8-.2 6.8 1.3 9.2 3.7l2.5 2.5c2.1 2.1 5 3.2 7.8 3.2" />
+          <path d="M43.5 28c-3.8-.2-6.8 1.3-9.2 3.7l-2.5 2.5c-2.1 2.1-5 3.2-7.8 3.2" />
+          <path d="M11 27c1.6 1.2 2.8 2.7 3.5 4.4M37 27c-1.6 1.2-2.8 2.7-3.5 4.4" />
+        </svg>
+        <span class="brand-lockup">
+          <span class="brand-title">Masaža</span>
+          <span class="brand-subtitle">KNEŽIJA</span>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Izbornik</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#pristup">Moj pristup</a>
+        <a href="#masaze">Masaže</a>
+        <a href="#iskustvo">O prostoru</a>
+        <a class="nav-cta" href="#kontakt">Dogovorimo termin <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="pocetna">
+      <div class="hero-content">
+        <div class="eyebrow">Masaža na Knežiji · Zagreb</div>
+        <h1>Usporite.<br><em>Udahnite.</em><br>Osjetite razliku.</h1>
+        <p class="hero-copy">Masaža je mali povratak sebi. Opustite napetost, odmorite misli i priuštite svom tijelu pažnju koju zaslužuje.</p>
+        <a class="button" href="#masaze">Otkrijte masaže <span class="arrow" aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="note-dot" aria-hidden="true"></span> Svaki tretman prilagođen je vama</div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Masaža u mirnom, toplom prostoru" fetchpriority="high">
+        <div class="photo-caption"><strong>Mir počinje ovdje</strong><span>Vaš trenutak opuštanja</span></div>
+      </div>
+    </section>
+
+    <section class="intro" id="pristup">
+      <div class="wrap">
+        <div class="eyebrow">Moj pristup</div>
+        <h2>Svako tijelo ima svoju priču.<br>Svaka masaža svoj ritam.</h2>
+        <p>Prije svakog tretmana razgovaramo o tome kako se osjećate i što vam treba. Zajedno biramo pristup koji će vam najviše odgovarati — bez žurbe i s pažnjom na svaki detalj.</p>
+      </div>
+    </section>
+
+    <section class="services wrap" id="masaze">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Pronađite svoj predah</div>
+          <h2>Masaža koja odgovara baš vama.</h2>
+        </div>
+        <p>Od nježnog opuštanja do ciljane masaže napetih mišića — svaki tretman prilagođavam vašim željama i osjećaju u tijelu.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <h3>Relaksacijska</h3>
+          <p>Nježni, ritmični pokreti za opuštanje tijela i predah od svakodnevnog tempa.</p>
+          <span class="service-icon" aria-hidden="true">↗</span>
+        </article>
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <h3>Sportska</h3>
+          <p>Ciljana masaža za aktivne mišiće, nakon napora ili kao dio vaše rutine oporavka.</p>
+          <span class="service-icon" aria-hidden="true">↗</span>
+        </article>
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <h3>Leđa i vrat</h3>
+          <p>Usmjerena pažnja na područja u kojima se često nakupljaju napetost i umor.</p>
+          <span class="service-icon" aria-hidden="true">↗</span>
+        </article>
+        <article class="service-card">
+          <span class="service-number">04</span>
+          <h3>Aromamasaža</h3>
+          <p>Umirujući dodir i odabrana eterična ulja za poseban, osjetilni doživljaj.</p>
+          <span class="service-icon" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience wrap" id="iskustvo">
+      <div class="experience-image">
+        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Detalj mirnog prostora za opuštanje" loading="lazy">
+      </div>
+      <div class="experience-copy">
+        <div class="eyebrow">Pažnja u svakom detalju</div>
+        <h2>Prostor u kojem ne morate ništa — samo biti.</h2>
+        <p>Topla atmosfera, miran ritam i osobni pristup stvaraju prostor u kojem možete otpustiti napetost. Ovdje je vaš predah važan od prvog trenutka.</p>
+        <a class="text-link" href="#kontakt">Saznajte više <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="Poruka vaše maserke">
+      <div class="quote-mark" aria-hidden="true">“</div>
+      <blockquote>Ne morate čekati da se umorite kako biste si priuštili malo pažnje.</blockquote>
+      <cite>Vaša maserka</cite>
+    </section>
+
+    <section class="contact wrap" id="kontakt">
+      <div>
+        <div class="eyebrow">Vaš trenutak počinje jednim pozivom</div>
+        <h2>Spremni za malo više lakoće?</h2>
+        <p class="contact-copy">Maserka je s Knežije, a za dostupnost termina u okolici slobodno se javite iz Knežije, Srednjaka, Jaruna, Vrbana ili Trešnjevke. Zajedno ćemo odabrati masažu i termin koji vam odgovaraju.</p>
+        <a class="button" href="#kontakt-podaci">Dogovorite svoj termin <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <aside class="contact-card" id="kontakt-podaci">
+        <h3>Rado ću vas saslušati.</h3>
+        <p>Za informacije o tretmanima, dostupnim terminima i lokaciji, javite mi se izravno.</p>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <span>Telefon</span>
+            <strong>Upišite broj telefona</strong>
+          </div>
+          <div class="contact-detail">
+            <span>Adresa</span>
+            <strong>Upišite adresu</strong>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <a class="brand" href="#pocetna" aria-label="Masaža Knežija — početna">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 27c-1.8-1.5-7.5-5.5-7.5-9.5a4.5 4.5 0 0 1 7.5-3.3 4.5 4.5 0 0 1 7.5 3.3c0 4-5.7 8-7.5 9.5Z" />
+          <path d="M4.5 28c3.8-.2 6.8 1.3 9.2 3.7l2.5 2.5c2.1 2.1 5 3.2 7.8 3.2" />
+          <path d="M43.5 28c-3.8-.2-6.8 1.3-9.2 3.7l-2.5 2.5c-2.1 2.1-5 3.2-7.8 3.2" />
+          <path d="M11 27c1.6 1.2 2.8 2.7 3.5 4.4M37 27c-1.6 1.2-2.8 2.7-3.5 4.4" />
+        </svg>
+        <span class="brand-lockup">
+          <span class="brand-title">Masaža</span>
+          <span class="brand-subtitle">KNEŽIJA</span>
+        </span>
+      </a>
+      <span class="footer-copy">S pažnjom, za vaše tijelo i mir.</span>
+    </div>
+  </footer>
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector("#nav-links");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isOpen));
+      navigation.classList.toggle("is-open", !isOpen);
+    });
+
+    navigation.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        menuButton.setAttribute("aria-expanded", "false");
+        navigation.classList.remove("is-open");
+      }
+    });
+  </script>
+</body>
+</html>
